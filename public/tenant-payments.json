@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "eraapart",
+    "propertyId": "5954",
+    "paymentMethods": {
+      "bankTransfer": {
+        "enabled": true,
+        "provider": "VIETQR",
+        "qrType": "VietQR",
+        "bank": {
+          "bankCode": "ICBKVNVX",
+          "bankBin": "970415",
+          "bankName": "Ngân hàng Thương mại Cổ phần Công Thương Việt Nam",
+          "accountNumber": "0937730678",
+          "accountName": "HUYNH THI CAM VAN"
+        },
+        "qrConfig": {
+          "template": "qr_only",
+          "currency": "VND",
+          "includeAmount": true,
+          "includeTransferContent": true,
+          "transferContentPrefix": "",
+          "transferContentField": "bookingCode"
+        }
+      }
+    }
+  },
+  {
+    "slug": "soneshomestay",
+    "propertyId": "6940",
+    "paymentMethods": {
+      "bankTransfer": {
+        "enabled": true,
+        "provider": "VIETQR",
+        "qrType": "VietQR",
+        "bank": {
+          "bankCode": "BIDVVNVX",
+          "bankBin": "970418",
+          "bankName": "Ngân hàng TMCP Đầu tư và Phát triển Việt Nam",
+          "accountNumber": "8600283679",
+          "accountName": "PHUONG HOANG MINH"
+        },
+        "qrConfig": {
+          "template": "qr_only",
+          "currency": "VND",
+          "includeAmount": true,
+          "includeTransferContent": true,
+          "transferContentPrefix": "",
+          "transferContentField": "bookingCode"
+        }
+      }
+    }
+  },
+  {
+    "slug": "nhachangvang",
+    "propertyId": "6462",
+    "paymentMethods": {
+      "bankTransfer": {
+        "enabled": true,
+        "provider": "VIETQR",
+        "qrType": "VietQR",
+        "bank": {
+          "bankCode": "VTCBVNVX",
+          "bankBin": "970407",
+          "bankName": "Ngân hàng TMCP Kỹ thương Việt Nam",
+          "accountNumber": "30909418389",
+          "accountName": "Ho Kinh Doanh Nha Chang Vang"
+        },
+        "qrConfig": {
+          "template": "qr_only",
+          "currency": "VND",
+          "includeAmount": true,
+          "includeTransferContent": true,
+          "transferContentPrefix": "",
+          "transferContentField": "bookingCode"
+        }
+      }
+    }
+  }
+]

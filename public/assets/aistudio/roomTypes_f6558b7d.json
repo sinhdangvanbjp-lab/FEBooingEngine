@@ -1,0 +1,94 @@
+{
+  "roomTypes": [
+    {
+      "id": "RT001",
+      "code": "DELUXE_GARDEN",
+      "name": "Deluxe Garden Room",
+      "nameVi": "Phòng Deluxe hướng vườn",
+      "description": "Phòng nghỉ tiện nghi với không gian hướng vườn.",
+      "descriptionVi": "Phòng nghỉ tiện nghi với không gian hướng vườn, phù hợp cho kỳ nghỉ của cặp đôi.",
+      "areaSqm": 28,
+      "maxAdults": 2,
+      "maxChildren": 1,
+      "maxOccupancy": 3,
+      "bedConfiguration": "1 giường King",
+      "amenities": [
+        "Wi-Fi",
+        "Điều hòa",
+        "TV",
+        "Minibar",
+        "Phòng tắm riêng"
+      ],
+      "images": [
+        {
+          "id": "RT001_IMG1",
+          "url": "https://placehold.co/1000x700?text=Deluxe+Garden+Room",
+          "alt": "Deluxe Garden Room - ảnh minh họa"
+        }
+      ],
+      "displayOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "RT002",
+      "code": "PREMIUM_RIVER_SUITE",
+      "name": "Premium River Suite",
+      "nameVi": "Phòng Premium River Suite",
+      "description": "Suite rộng rãi với tầm nhìn sông.",
+      "descriptionVi": "Suite rộng rãi, thiết kế hiện đại và có tầm nhìn sông.",
+      "areaSqm": 40,
+      "maxAdults": 2,
+      "maxChildren": 2,
+      "maxOccupancy": 4,
+      "bedConfiguration": "1 giường King",
+      "amenities": [
+        "Wi-Fi",
+        "Điều hòa",
+        "TV",
+        "Minibar",
+        "Bồn tắm",
+        "Ban công"
+      ],
+      "images": [
+        {
+          "id": "RT002_IMG1",
+          "url": "https://placehold.co/1000x700?text=Premium+River+Suite",
+          "alt": "Premium River Suite - ảnh minh họa"
+        }
+      ],
+      "displayOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "RT003",
+      "code": "FAMILY_RESIDENCE",
+      "name": "Family Residence",
+      "nameVi": "Phòng Family Residence",
+      "description": "Không gian rộng cho gia đình hoặc nhóm nhỏ.",
+      "descriptionVi": "Không gian rộng rãi dành cho gia đình hoặc nhóm nhỏ.",
+      "areaSqm": 55,
+      "maxAdults": 4,
+      "maxChildren": 2,
+      "maxOccupancy": 6,
+      "bedConfiguration": "1 giường King và 2 giường đơn",
+      "amenities": [
+        "Wi-Fi",
+        "Điều hòa",
+        "TV",
+        "Minibar",
+        "Khu vực tiếp khách",
+        "Bếp nhỏ"
+      ],
+      "images": [
+        {
+          "id": "RT003_IMG1",
+          "url": "https://placehold.co/1000x700?text=Family+Residence",
+          "alt": "Family Residence - ảnh minh họa"
+        }
+      ],
+      "displayOrder": 3,
+      "isActive": true
+    }
+  ],
+  "_demoNotice": "Sức chứa, tiện nghi và mô tả là dữ liệu minh họa, cần thay bằng cấu hình thực tế do khách sạn/PMS cung cấp."
+}

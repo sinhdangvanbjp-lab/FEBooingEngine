@@ -1,0 +1,22 @@
+{
+ "tenants": [
+   {
+     "slug": "elysian",
+     "propertyId": "5636",
+     "name": "Elysian",
+     "enabled": true
+   },
+   {
+     "slug": "ysiztel",
+     "propertyId": "5586",
+     "name": "Ysiztel Hội An",
+     "enabled": true
+   },
+    {
+      "slug": "eraapart",
+      "propertyId": "5954",
+      "name": "ERA APARTMENT",
+      "enabled": true
+    }
+ ]
+}

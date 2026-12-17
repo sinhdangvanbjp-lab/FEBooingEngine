@@ -1,0 +1,107 @@
+{
+  "ratePlans": [
+    {
+      "id": "RP001",
+      "roomTypeId": "RT001",
+      "code": "FLEXIBLE",
+      "name": "Flexible Rate",
+      "nameVi": "Giá linh hoạt",
+      "description": "Có thể hủy theo điều kiện giả lập.",
+      "mealPlan": "ROOM_ONLY",
+      "mealPlanLabel": "Không bao gồm bữa sáng",
+      "cancellationPolicy": {
+        "type": "FLEXIBLE_DEMO",
+        "description": "Có thể hủy miễn phí trước ngày nhận phòng 3 ngày (quy tắc minh họa)."
+      },
+      "pricePerNight": 1200000,
+      "currency": "VND",
+      "isActive": true
+    },
+    {
+      "id": "RP002",
+      "roomTypeId": "RT001",
+      "code": "NON_REFUNDABLE",
+      "name": "Non-refundable",
+      "nameVi": "Giá không hoàn hủy",
+      "description": "Mức giá ưu đãi với điều kiện không hoàn hủy giả lập.",
+      "mealPlan": "ROOM_ONLY",
+      "mealPlanLabel": "Không bao gồm bữa sáng",
+      "cancellationPolicy": {
+        "type": "NON_REFUNDABLE_DEMO",
+        "description": "Không hoàn tiền khi hủy (quy tắc minh họa)."
+      },
+      "pricePerNight": 1050000,
+      "currency": "VND",
+      "isActive": true
+    },
+    {
+      "id": "RP003",
+      "roomTypeId": "RT002",
+      "code": "FLEXIBLE",
+      "name": "Flexible Rate",
+      "nameVi": "Giá linh hoạt",
+      "description": "Có thể hủy theo điều kiện giả lập.",
+      "mealPlan": "BREAKFAST",
+      "mealPlanLabel": "Bao gồm bữa sáng",
+      "cancellationPolicy": {
+        "type": "FLEXIBLE_DEMO",
+        "description": "Có thể hủy miễn phí trước ngày nhận phòng 3 ngày (quy tắc minh họa)."
+      },
+      "pricePerNight": 1800000,
+      "currency": "VND",
+      "isActive": true
+    },
+    {
+      "id": "RP004",
+      "roomTypeId": "RT002",
+      "code": "NON_REFUNDABLE",
+      "name": "Non-refundable",
+      "nameVi": "Giá không hoàn hủy",
+      "description": "Mức giá ưu đãi với điều kiện không hoàn hủy giả lập.",
+      "mealPlan": "BREAKFAST",
+      "mealPlanLabel": "Bao gồm bữa sáng",
+      "cancellationPolicy": {
+        "type": "NON_REFUNDABLE_DEMO",
+        "description": "Không hoàn tiền khi hủy (quy tắc minh họa)."
+      },
+      "pricePerNight": 1600000,
+      "currency": "VND",
+      "isActive": true
+    },
+    {
+      "id": "RP005",
+      "roomTypeId": "RT003",
+      "code": "FLEXIBLE",
+      "name": "Flexible Rate",
+      "nameVi": "Giá linh hoạt",
+      "description": "Có thể hủy theo điều kiện giả lập.",
+      "mealPlan": "BREAKFAST",
+      "mealPlanLabel": "Bao gồm bữa sáng",
+      "cancellationPolicy": {
+        "type": "FLEXIBLE_DEMO",
+        "description": "Có thể hủy miễn phí trước ngày nhận phòng 3 ngày (quy tắc minh họa)."
+      },
+      "pricePerNight": 2500000,
+      "currency": "VND",
+      "isActive": true
+    },
+    {
+      "id": "RP006",
+      "roomTypeId": "RT003",
+      "code": "NON_REFUNDABLE",
+      "name": "Non-refundable",
+      "nameVi": "Giá không hoàn hủy",
+      "description": "Mức giá ưu đãi với điều kiện không hoàn hủy giả lập.",
+      "mealPlan": "BREAKFAST",
+      "mealPlanLabel": "Bao gồm bữa sáng",
+      "cancellationPolicy": {
+        "type": "NON_REFUNDABLE_DEMO",
+        "description": "Không hoàn tiền khi hủy (quy tắc minh họa)."
+      },
+      "pricePerNight": 2300000,
+      "currency": "VND",
+      "isActive": true
+    }
+  ],
+  "_demoNotice": "Giá/đêm và chính sách hủy chỉ để minh họa. Chưa xác định thuế, phí, phụ thu, trẻ em, điều kiện giá thực tế."
+}

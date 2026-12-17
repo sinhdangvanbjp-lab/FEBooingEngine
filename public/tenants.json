@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "eraapart",
+    "propertyId": "5954",
+    "name": "ERA APARTMENT",
+    "enabled": true
+  },
+  {
+    "slug": "elysian",
+    "propertyId": "5636",
+    "name": "Era Apartment",
+    "enabled": true
+  },
+  {
+    "slug": "soneshomestay",
+    "propertyId": "6940",
+    "name": "Sones Homestay",
+    "enabled": true
+  },
+  {
+    "slug": "nhachangvang",
+    "propertyId": "6462",
+    "name": "Nhà Chạng Vạng",
+    "enabled": true
+  }
+]

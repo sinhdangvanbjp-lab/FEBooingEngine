@@ -1,0 +1,5 @@
+{
+  "RECAPTCHA_SITE_KEY": "6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI",
+  "PMS_API_URL": "https://be2026.bluejaypms.com/api",
+  "USE_PMS_API": "true"
+}

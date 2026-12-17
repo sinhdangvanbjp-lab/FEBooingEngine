@@ -1,0 +1,6 @@
+{
+  "name": "Blue Jay Booking Engine",
+  "description": "Nền tảng Booking Engine cho Blue Jay PMS",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

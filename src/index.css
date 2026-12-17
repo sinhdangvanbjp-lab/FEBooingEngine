@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: var(--primary-color, #004F87);
+  --color-primary-hover: var(--primary-hover, #003e6b);
+  --color-primary-active: var(--primary-active, #002f52);
+  --color-primary-light: var(--primary-light, #edf5fc);
+  --color-primary-disabled: var(--primary-disabled, #93bbfb);
+}
+
+:root {
+  --primary-color: #004F87;
+  --primary-hover: #003e6b;
+  --primary-active: #002f52;
+  --primary-light: #edf5fc;
+  --primary-disabled: #93bbfb;
+}

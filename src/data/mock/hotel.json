@@ -1,0 +1,83 @@
+{
+  "hotel": {
+    "name": "Elysian Home Trần Quang Khải",
+    "address": "221 Trần Quang Khải, Phường Tân Định, Quận 1, TP. Hồ Chí Minh",
+    "Hotline": "0937730679",
+    "Website": "elysian.vn",
+    "Email": "elysian@gmail.com",
+    "description": "Elysian Home Trần Quang Khải là điểm dừng chân lý tưởng dành cho du khách muốn khám phá nhịp sống sôi động của TP. Hồ Chí Minh. Tọa lạc tại 221 Trần Quang Khải, Phường Tân Định, Quận 1, khách sạn sở hữu vị trí thuận tiện, dễ dàng di chuyển đến Chợ Tân Định, Nhà thờ Đức Bà, Dinh Độc Lập và nhiều địa điểm tham quan nổi tiếng khác.",
+    "languages": [
+      {
+        "code": "vi",
+        "name": "Tiếng Việt"
+      },
+      {
+        "code": "en",
+        "name": "English"
+      }
+    ],
+    "checkInTime": "14:00",
+    "checkOutTime": "12:00",
+    "amenities": [
+      "Wi-Fi miễn phí",
+      "Điều hòa",
+      "Lễ tân 24 giờ",
+      "Thang máy",
+      "Máy sấy tóc",
+      "Vòi hoa sen",
+      "Dép lê",
+      "Bình đun siêu tốc"
+    ],
+    "facilities": [
+      "Hồ bơi",
+      "Gym",
+      "Spa",
+      "Nail"
+    ],
+    "media": {
+      "logo": {
+        "id": "hotel-logo",
+        "url": "/assets/aistudio/image-40ce6de4421aa932_ff3d706e.png",
+        "alt": "Elysian Home Logo",
+        "placeholder": "Ảnh Logo"
+      },
+      "gallery": [
+        {
+          "id": "hotel-image-01",
+          "url": "",
+          "alt": "Ảnh khách sạn 1",
+          "placeholder": "Ảnh 1",
+          "sortOrder": 1
+        },
+        {
+          "id": "hotel-image-02",
+          "url": "",
+          "alt": "Ảnh khách sạn 2",
+          "placeholder": "Ảnh 2",
+          "sortOrder": 2
+        },
+        {
+          "id": "hotel-image-03",
+          "url": "",
+          "alt": "Ảnh khách sạn 3",
+          "placeholder": "Ảnh 3",
+          "sortOrder": 3
+        },
+        {
+          "id": "hotel-image-04",
+          "url": "",
+          "alt": "Ảnh khách sạn 4",
+          "placeholder": "Ảnh 4",
+          "sortOrder": 4
+        },
+        {
+          "id": "hotel-image-05",
+          "url": "",
+          "alt": "Ảnh khách sạn 5",
+          "placeholder": "Ảnh 5",
+          "sortOrder": 5
+        }
+      ]
+    }
+  }
+}

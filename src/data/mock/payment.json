@@ -1,0 +1,24 @@
+{
+  "paymentMethods": {
+    "bankTransfer": {
+      "enabled": true,
+      "provider": "VIETQR",
+      "qrType": "VietQR",
+      "bank": {
+        "bankCode": "ICBKVNVX",
+        "bankBin": "970415",
+        "bankName": "Ngân hàng Thương mại Cổ phần Công Thương Việt Nam",
+        "accountNumber": "0937730678",
+        "accountName": "HUYNH THI CAM VAN"
+      },
+      "qrConfig": {
+        "template": "qr_only",
+        "currency": "VND",
+        "includeAmount": true,
+        "includeTransferContent": true,
+        "transferContentPrefix": "",
+        "transferContentField": "bookingCode"
+      }
+    }
+  }
+}
